@@ -1,0 +1,9 @@
+cd ~/Desktop/fastapi-demo-api && cat << 'EOF' > requirements.txt
+fastapi
+uvicorn
+streamlit
+scikit-learn==1.6.1
+pandas
+pydantic
+requests
+EOF
